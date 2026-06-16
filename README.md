@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm JiYun 👋
 
-<!--
-**jiyun-devlog/jiyun-devlog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java Backend Developer
+* Logistics & SCM System Development
+* Oracle / SQL
+* Interested in Spring Boot, AWS, Kafka
+
+## Experience
+
+* Logistics & SCM System Development
+* Service Parts Delivery System Development & Operations
+* System Integration & Interface Development
+* Java Backend Development
+* Oracle Database Development
+* Batch Processing & Data Synchronization
+* Incident Analysis & Performance Improvement
+  
+## Education
+
+* Renmin University of China
+* Beijing National Day School
+
+## Languages
+
+* Korean (Native)
+* Chinese (Fluent)
